@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.13](https://github.com/pkcprotocol/pkc-http-router/compare/v0.0.12...v0.0.13) (2026-12-28)
+
+### Bug Fixes
+
+* keep verified provider records in signed time order ([#12](https://github.com/pkcprotocol/pkc-http-router/issues/12)) ([ce60e31](https://github.com/pkcprotocol/pkc-http-router/commit/ce60e31b160123676afe9b91aab9892f865160cc)), closes [#11](https://github.com/pkcprotocol/pkc-http-router/issues/11)
+
 ## [0.0.12](https://github.com/pkcprotocol/pkc-http-router/compare/v0.0.11...v0.0.12) (2026-11-09)
 
 ### Bug Fixes
