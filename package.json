@@ -45,10 +45,11 @@
   },
   "overrides": {
     "get-uri": {
-      "basic-ftp": "6.2.3"
+      "basic-ftp": "6.2.4"
     },
     "release-it": {
-      "undici": "6.29.1"
+      "undici": "6.29.1",
+      "semver": "7.8.6"
     }
   }
 }
